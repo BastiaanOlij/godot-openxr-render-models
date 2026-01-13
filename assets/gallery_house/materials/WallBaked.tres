@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dydbnbxy58bb0"]
+
+[ext_resource type="Texture2D" uid="uid://dq0x5lbdkltul" path="res://assets/gallery_house/vr_gallery_house_baked_20.jpg" id="1_p235l"]
+
+[resource]
+resource_name = "WallBaked"
+shading_mode = 0
+albedo_texture = ExtResource("1_p235l")

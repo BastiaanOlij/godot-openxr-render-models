@@ -1,0 +1,319 @@
+[gd_scene load_steps=49 format=3 uid="uid://dea74h80rok4i"]
+
+[ext_resource type="PackedScene" uid="uid://y3nawemqnqul" path="res://assets/gallery_house/vr_gallery_house_baked.glb" id="1_vj5s5"]
+[ext_resource type="Texture2D" uid="uid://dg725sjm72jer" path="res://assets/pictures/Godot Logo.jpg" id="2_b726n"]
+[ext_resource type="Texture2D" uid="uid://cw3517wk1dlco" path="res://assets/pictures/Portrait01.jpg" id="3_2wjox"]
+[ext_resource type="Texture2D" uid="uid://b3e2ykwlrjl4" path="res://assets/pictures/Landscape01.jpg" id="4_wln0p"]
+[ext_resource type="Texture2D" uid="uid://u3c1etyukqd4" path="res://assets/pictures/Portrait02.jpg" id="5_2xnrs"]
+[ext_resource type="Texture2D" uid="uid://brdlcc37uau31" path="res://assets/pictures/Landscape02.jpg" id="6_sk17m"]
+[ext_resource type="Texture2D" uid="uid://cjk16nedv337k" path="res://assets/pictures/Portrait03.jpg" id="7_hp737"]
+[ext_resource type="Texture2D" uid="uid://c5qewkw8sql6b" path="res://assets/pictures/Monado.png" id="8_v7gq3"]
+[ext_resource type="Texture2D" uid="uid://dgkj67h4iw4yq" path="res://assets/pictures/Landscape03.jpg" id="9_5aibj"]
+[ext_resource type="Texture2D" uid="uid://dxyl5r3fbbf1u" path="res://assets/pictures/Portrait04.jpg" id="10_ve84r"]
+[ext_resource type="Texture2D" uid="uid://1pq7rynis8yj" path="res://assets/pictures/Godot.png" id="11_fa6io"]
+[ext_resource type="Texture2D" uid="uid://ifwl1sib7dpx" path="res://assets/pictures/Landscape04.jpg" id="12_elmvx"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_fh3bh"]
+sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+ground_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+
+[sub_resource type="Sky" id="Sky_5eh1m"]
+sky_material = SubResource("ProceduralSkyMaterial_fh3bh")
+
+[sub_resource type="Environment" id="Environment_pjbsj"]
+background_mode = 1
+sky = SubResource("Sky_5eh1m")
+ambient_light_source = 2
+ambient_light_color = Color(0.505344, 0.505344, 0.505344, 1)
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cme0h"]
+shading_mode = 0
+albedo_color = Color(0.641934, 0.641934, 0.641934, 1)
+albedo_texture = ExtResource("2_b726n")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m674k"]
+shading_mode = 0
+albedo_texture = ExtResource("3_2wjox")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kco3l"]
+shading_mode = 0
+albedo_texture = ExtResource("4_wln0p")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qt7xv"]
+shading_mode = 0
+albedo_texture = ExtResource("5_2xnrs")
+uv1_scale = Vector3(1, -0.6, 1)
+uv1_offset = Vector3(0, -0.2, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ve5r"]
+shading_mode = 0
+albedo_texture = ExtResource("6_sk17m")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6gtfn"]
+shading_mode = 0
+albedo_texture = ExtResource("7_hp737")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rpyke"]
+shading_mode = 0
+albedo_texture = ExtResource("8_v7gq3")
+uv1_scale = Vector3(1.41, -1, 1)
+uv1_offset = Vector3(-0.215, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_41ouu"]
+shading_mode = 0
+albedo_texture = ExtResource("9_5aibj")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iwcbn"]
+shading_mode = 0
+albedo_texture = ExtResource("10_ve84r")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ah087"]
+shading_mode = 0
+albedo_texture = ExtResource("11_fa6io")
+uv1_scale = Vector3(1.225, -1, 1)
+uv1_offset = Vector3(-0.11, 0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8tb81"]
+shading_mode = 0
+albedo_texture = ExtResource("12_elmvx")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l25yq"]
+shading_mode = 0
+albedo_texture = ExtResource("6_sk17m")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_emh8a"]
+shading_mode = 0
+albedo_texture = ExtResource("3_2wjox")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oya5a"]
+shading_mode = 0
+albedo_texture = ExtResource("4_wln0p")
+uv1_scale = Vector3(1, -1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ojepq"]
+size = Vector3(10.4841, 7.96226, 16.8074)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mm3y0"]
+size = Vector3(1, 0.673, 7.3396)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2phho"]
+size = Vector3(3.77074, 7.59502, 4.70837)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rttpl"]
+size = Vector3(1, 0.37207, 4.78571)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dgdgf"]
+size = Vector3(1.39648, 2.4, 6.324)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3go4w"]
+size = Vector3(2.50348, 2.4, 0.501465)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3eav1"]
+size = Vector3(0.234375, 2.4, 2.70508)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u33q3"]
+size = Vector3(6.69312, 2.4, 0.418823)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n0sq7"]
+size = Vector3(0.256836, 2.4, 5.1015)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m5hf7"]
+size = Vector3(4.226, 3, 0.293945)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_occ37"]
+size = Vector3(0.287964, 3, 5.19827)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ntb1"]
+size = Vector3(0.275146, 2.4, 1.92163)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uxmb2"]
+size = Vector3(1.87804, 3, 0.146973)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5pdka"]
+size = Vector3(0.379333, 2.4, 7.19754)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jg6oi"]
+size = Vector3(10.2305, 2.4, 0.351196)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dub7c"]
+size = Vector3(2.19647, 2.4, 1.55347)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fn26b"]
+size = Vector3(4.12793, 2.4, 0.155151)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0itak"]
+size = Vector3(0.465424, 0.750977, 0.463165)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_nihqn"]
+radius = 1.43402
+
+[node name="VRGalleryHouse" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_pjbsj")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_vj5s5")]
+
+[node name="Object_9" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="1"]
+material_override = SubResource("StandardMaterial3D_cme0h")
+
+[node name="Object_10" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="2"]
+material_override = SubResource("StandardMaterial3D_m674k")
+
+[node name="Object_11" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="3"]
+material_override = SubResource("StandardMaterial3D_kco3l")
+
+[node name="Object_12" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="4"]
+material_override = SubResource("StandardMaterial3D_qt7xv")
+
+[node name="Object_13" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="5"]
+material_override = SubResource("StandardMaterial3D_6ve5r")
+
+[node name="Object_14" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="6"]
+material_override = SubResource("StandardMaterial3D_6gtfn")
+
+[node name="Object_15" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="7"]
+material_override = SubResource("StandardMaterial3D_rpyke")
+
+[node name="Object_16" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="8"]
+material_override = SubResource("StandardMaterial3D_41ouu")
+
+[node name="Object_17" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="9"]
+material_override = SubResource("StandardMaterial3D_iwcbn")
+
+[node name="Object_18" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="10"]
+material_override = SubResource("StandardMaterial3D_ah087")
+
+[node name="Object_19" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="11"]
+material_override = SubResource("StandardMaterial3D_8tb81")
+
+[node name="Object_20" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="12"]
+material_override = SubResource("StandardMaterial3D_l25yq")
+
+[node name="Object_21" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="13"]
+material_override = SubResource("StandardMaterial3D_emh8a")
+
+[node name="Object_22" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/Pictures_2" index="14"]
+material_override = SubResource("StandardMaterial3D_oya5a")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="MainFloor" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.804616, -3.98113, -4.35818)
+shape = SubResource("BoxShape3D_ojepq")
+
+[node name="FloorExtension" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.88215, -0.336621, -9.10086)
+shape = SubResource("BoxShape3D_mm3y0")
+
+[node name="LowerFloor" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8599, -4.2327, -2.80528)
+shape = SubResource("BoxShape3D_2phho")
+
+[node name="Stairs01" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.33967, -0.487193, -2.8777)
+shape = SubResource("BoxShape3D_rttpl")
+
+[node name="Stairs02" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.13903, -0.347193, -2.8777)
+shape = SubResource("BoxShape3D_rttpl")
+
+[node name="InvisibleWall" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.21676, 1.2, 0.024)
+shape = SubResource("BoxShape3D_dgdgf")
+
+[node name="Wall01" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.78721, 1.2, 3.39627)
+shape = SubResource("BoxShape3D_3go4w")
+
+[node name="Wall02" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.78721, 1.2, -3.30378)
+shape = SubResource("BoxShape3D_3go4w")
+
+[node name="Wall03" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.39056, 1.2, 2.82596)
+shape = SubResource("BoxShape3D_3eav1")
+
+[node name="Wall04" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.39056, 1.2, -2.75287)
+shape = SubResource("BoxShape3D_3eav1")
+
+[node name="Wall05" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 4.22111)
+shape = SubResource("BoxShape3D_u33q3")
+
+[node name="Wall06" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3545, 1.2, 1.59744)
+shape = SubResource("BoxShape3D_n0sq7")
+
+[node name="Wall07" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.574, 1, -0.353027)
+shape = SubResource("BoxShape3D_m5hf7")
+
+[node name="Wall08" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.574, 1, -5.27838)
+shape = SubResource("BoxShape3D_m5hf7")
+
+[node name="Wall09" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.81659, 1, -2.82502)
+shape = SubResource("BoxShape3D_occ37")
+
+[node name="Wall10" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.35713, 1.2, -4.16647)
+shape = SubResource("BoxShape3D_4ntb1")
+
+[node name="Wall11" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8294, 1, -3.14705)
+shape = SubResource("BoxShape3D_uxmb2")
+
+[node name="Wall12" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.20766, 1.2, -9.12828)
+shape = SubResource("BoxShape3D_5pdka")
+
+[node name="Wall13" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25665, 1.2, -9.12828)
+shape = SubResource("BoxShape3D_5pdka")
+
+[node name="Wall14" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0146484, 1.2, -12.7173)
+shape = SubResource("BoxShape3D_jg6oi")
+
+[node name="Wall15" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.37056, 1.4, -4.68122)
+shape = SubResource("BoxShape3D_dub7c")
+
+[node name="Wall16" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.29847, 1.4, -4.68122)
+shape = SubResource("BoxShape3D_dub7c")
+
+[node name="Wall17" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.06475, 1.2, -5.54189)
+shape = SubResource("BoxShape3D_fn26b")
+
+[node name="Wall18" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.02181, 1.2, -5.54189)
+shape = SubResource("BoxShape3D_fn26b")
+
+[node name="Artwork01" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.22437, -0.124512, -1.79174)
+shape = SubResource("BoxShape3D_0itak")
+
+[node name="Artwork02" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.67745, 0.303922, -1.58021)
+shape = SubResource("BoxShape3D_0itak")
+
+[node name="Artwork03" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.09044, -9.16401)
+shape = SubResource("SphereShape3D_nihqn")
+
+[editable path="Sketchfab_Scene"]

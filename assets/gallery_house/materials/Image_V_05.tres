@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://btjguslfrgph4"]
+
+[ext_resource type="Texture2D" uid="uid://bxtejch0lesi7" path="res://assets/gallery_house/vr_gallery_house_baked_15.jpg" id="1_wilod"]
+
+[resource]
+resource_name = "Image_V_05"
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_wilod")

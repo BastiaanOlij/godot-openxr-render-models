@@ -1,0 +1,160 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://y3nawemqnqul"
+path="res://.godot/imported/vr_gallery_house_baked.glb-7119ff9a167fee7de4ccc51507c93c9f.scn"
+
+[deps]
+
+source_file="res://assets/gallery_house/vr_gallery_house_baked.glb"
+dest_files=["res://.godot/imported/vr_gallery_house_baked.glb-7119ff9a167fee7de4ccc51507c93c9f.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"DecoLampBaked": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/DecoLampBaked.tres",
+"use_external/path": "uid://c5hrn25dpf0c7"
+},
+"FloorBaked": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/FloorBaked.tres",
+"use_external/path": "uid://cps32gkh1chg0"
+},
+"Glass": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Glass.tres",
+"use_external/path": "uid://cx7a2wi02qvv4"
+},
+"Image_H_01": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_01.tres",
+"use_external/path": "uid://cr6dfhf8oqh6v"
+},
+"Image_H_02": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_02.tres",
+"use_external/path": "uid://hd3srvjowet8"
+},
+"Image_H_03": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_03.tres",
+"use_external/path": "uid://b3e1gw3y8hhpo"
+},
+"Image_H_04": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_04.tres",
+"use_external/path": "uid://tqte45mvycrx"
+},
+"Image_H_05": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_05.tres",
+"use_external/path": "uid://d3u0hga1ppiav"
+},
+"Image_H_06": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_06.tres",
+"use_external/path": "uid://c6q0ku8pvdygk"
+},
+"Image_H_07": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_07.tres",
+"use_external/path": "uid://b7m37orw8dc38"
+},
+"Image_H_08": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_08.tres",
+"use_external/path": "uid://lw4hkq41fn6h"
+},
+"Image_H_09": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_H_09.tres",
+"use_external/path": "uid://cj7bar1qlgw55"
+},
+"Image_V_01": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_V_01.tres",
+"use_external/path": "uid://diko2iejslyfr"
+},
+"Image_V_02": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_V_02.tres",
+"use_external/path": "uid://boxu6sfkarg58"
+},
+"Image_V_03": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_V_03.tres",
+"use_external/path": "uid://b2bnvf7xjpcta"
+},
+"Image_V_04": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_V_04.tres",
+"use_external/path": "uid://cfbt70v1b30vm"
+},
+"Image_V_05": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Image_V_05.tres",
+"use_external/path": "uid://btjguslfrgph4"
+},
+"Picture_Frame": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Picture_Frame.tres",
+"use_external/path": "uid://bjy06pou7v0y5"
+},
+"Terasse_baked": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/Terasse_baked.tres",
+"use_external/path": "uid://b1hy77xbhqmm"
+},
+"WallBaked": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/WallBaked.tres",
+"use_external/path": "uid://dydbnbxy58bb0"
+},
+"WoodBaked": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/WoodBaked.tres",
+"use_external/path": "uid://cto3jus8a5st2"
+},
+"material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/material.tres",
+"use_external/path": "uid://dw32xas7hbop1"
+},
+"material_22": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://assets/gallery_house/materials/material_22.tres",
+"use_external/path": "uid://cpmvpjlxkijj4"
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cx7a2wi02qvv4"]
+
+[ext_resource type="Texture2D" uid="uid://ccr5neyxey318" path="res://assets/gallery_house/vr_gallery_house_baked_1.png" id="1_krt3s"]
+
+[resource]
+resource_name = "Glass"
+transparency = 4
+cull_mode = 2
+shading_mode = 0
+albedo_texture = ExtResource("1_krt3s")

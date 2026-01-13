@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://c5hrn25dpf0c7"]
+
+[ext_resource type="Texture2D" uid="uid://ok6txl41yq5o" path="res://assets/gallery_house/vr_gallery_house_baked_17.jpg" id="1_73yrf"]
+
+[resource]
+resource_name = "DecoLampBaked"
+shading_mode = 0
+albedo_texture = ExtResource("1_73yrf")

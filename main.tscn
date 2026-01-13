@@ -1,0 +1,116 @@
+[gd_scene load_steps=14 format=3 uid="uid://cdgl0r5ii433j"]
+
+[ext_resource type="Script" uid="uid://buugqoh2qk24v" path="res://xr/start_vr.gd" id="1_1bvp3"]
+[ext_resource type="Script" uid="uid://c2dpxp8bfsifn" path="res://main.gd" id="1_272bh"]
+[ext_resource type="Script" uid="uid://bktomjfoggdfk" path="res://xr/xr_turn.gd" id="2_272bh"]
+[ext_resource type="Script" uid="uid://bo3x0eq5vkdi0" path="res://xr/xr_movement.gd" id="3_7mycd"]
+[ext_resource type="Script" uid="uid://bqq7bd6sumeyb" path="res://xr/xr_collision_hands.gd" id="5_kek77"]
+[ext_resource type="PackedScene" uid="uid://dea74h80rok4i" path="res://assets/gallery_house/vr_gallery_house.tscn" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://c1vbw0cnai7xc" path="res://xr/xr_hand_pose_offset.gd" id="6_4c57u"]
+[ext_resource type="PackedScene" uid="uid://dfpwh0nvcb8i5" path="res://assets/hands/LeftHandHumanoid.gltf" id="6_5vw27"]
+[ext_resource type="PackedScene" uid="uid://chlax58qn2qof" path="res://assets/hands/RightHandHumanoid.gltf" id="7_kek77"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+tonemap_mode = 2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_efxa6"]
+size = Vector3(0.06738281, 0.15014648, 0.22675781)
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_272bh")
+
+[node name="StartVR" type="Node3D" parent="."]
+script = ExtResource("1_1bvp3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.677619, -0.2630363, 0.68676394, 0.38389486, 0.66999656, 0.6353972, -0.6272618, 0.6942022, -0.35302404, 8.79418, 2, 0)
+shadow_enabled = true
+shadow_bias = 0.01
+directional_shadow_mode = 1
+directional_shadow_max_distance = 10.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_0xm2m")
+
+[node name="VRGalleryHouse" parent="." instance=ExtResource("5_lquwl")]
+
+[node name="XROrigin3D" type="XROrigin3D" parent="."]
+
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+
+[node name="LeftHand" type="XRController3D" parent="XROrigin3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1, -0.5)
+tracker = &"left_hand"
+pose = &"grip"
+show_when_tracked = true
+
+[node name="XRTurn" type="Node" parent="XROrigin3D/LeftHand"]
+script = ExtResource("2_272bh")
+metadata/_custom_type_script = "uid://bktomjfoggdfk"
+
+[node name="XRCollisionHands3D" type="AnimatableBody3D" parent="XROrigin3D/LeftHand"]
+script = ExtResource("5_kek77")
+metadata/_custom_type_script = "uid://bqq7bd6sumeyb"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="XROrigin3D/LeftHand/XRCollisionHands3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.06337893)
+shape = SubResource("BoxShape3D_efxa6")
+
+[node name="OpenXRRenderModelManager" type="OpenXRRenderModelManager" parent="XROrigin3D/LeftHand/XRCollisionHands3D"]
+tracker = 2
+make_local_to_pose = "grip"
+
+[node name="XRHandPoseOffset3D" type="Node3D" parent="XROrigin3D/LeftHand/XRCollisionHands3D"]
+script = ExtResource("6_4c57u")
+metadata/_custom_type_script = "uid://c1vbw0cnai7xc"
+
+[node name="LeftHandHumanoid2" parent="XROrigin3D/LeftHand/XRCollisionHands3D/XRHandPoseOffset3D" instance=ExtResource("6_5vw27")]
+
+[node name="XRHandModifier3D" type="XRHandModifier3D" parent="XROrigin3D/LeftHand/XRCollisionHands3D/XRHandPoseOffset3D/LeftHandHumanoid2/LeftHandHumanoid/Skeleton3D" index="1"]
+
+[node name="RightHand" type="XRController3D" parent="XROrigin3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1, -0.5)
+tracker = &"right_hand"
+pose = &"grip"
+show_when_tracked = true
+
+[node name="XRMovement" type="Node" parent="XROrigin3D/RightHand"]
+script = ExtResource("3_7mycd")
+metadata/_custom_type_script = "uid://bo3x0eq5vkdi0"
+
+[node name="XRCollisionHands3D" type="AnimatableBody3D" parent="XROrigin3D/RightHand"]
+script = ExtResource("5_kek77")
+metadata/_custom_type_script = "uid://bqq7bd6sumeyb"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="XROrigin3D/RightHand/XRCollisionHands3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.06337893)
+shape = SubResource("BoxShape3D_efxa6")
+
+[node name="OpenXRRenderModelManager" type="OpenXRRenderModelManager" parent="XROrigin3D/RightHand/XRCollisionHands3D"]
+tracker = 3
+make_local_to_pose = "grip"
+
+[node name="XRHandPoseOffset3D" type="Node3D" parent="XROrigin3D/RightHand/XRCollisionHands3D"]
+script = ExtResource("6_4c57u")
+metadata/_custom_type_script = "uid://c1vbw0cnai7xc"
+
+[node name="RightHandHumanoid2" parent="XROrigin3D/RightHand/XRCollisionHands3D/XRHandPoseOffset3D" instance=ExtResource("7_kek77")]
+
+[node name="XRHandModifier3D" type="XRHandModifier3D" parent="XROrigin3D/RightHand/XRCollisionHands3D/XRHandPoseOffset3D/RightHandHumanoid2/RightHandHumanoid/Skeleton3D" index="1"]
+hand_tracker = &"/user/hand_tracker/right"
+
+[node name="OpenXRRenderModelManager" type="OpenXRRenderModelManager" parent="XROrigin3D"]
+tracker = 1
+
+[editable path="XROrigin3D/LeftHand/XRCollisionHands3D/XRHandPoseOffset3D/LeftHandHumanoid2"]
+[editable path="XROrigin3D/RightHand/XRCollisionHands3D/XRHandPoseOffset3D/RightHandHumanoid2"]
